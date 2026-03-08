@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>75 Claymoss Road | Homes for Families, Pros, and Students in Brighton, MA</title>
+    <!-- OG Meta -->
+    <meta property="og:title" content="75 Claymoss Road — Brighton, MA">
+    <meta property="og:description"
+        content="2.5BR house with 2 free parking spots, private basement & massive sun room. Save $11,600/yr vs luxury apartments. Now leasing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://claymoss.bond">
+    <meta property="og:image" content="https://claymoss.bond/og-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description"
+        content="Stop overpaying for a luxury box. 75 Claymoss Road offers 2.5BR, 2 parking spots, a private basement & massive living space in Brighton, MA — a place to bond with friends, family, and housemates.">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" defer></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { navy: { 950: '#0a0e1a', 900: '#0f1629', 800: '#151d3a', 700: '#1e2a4a', 600: '#2a3a5c' }, slate: { 750: '#293548' }, action: { 500: '#f97316', 600: '#ea580c', 700: '#c2410c' }, mint: { 400: '#34d399' } }, fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] } } } }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0e1a;
+            color: #e2e8f0;
+            overflow-x: hidden
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0
+            }
+
+            to {
+                opacity: 1
+            }
+        }
+
+        @keyframes slideInL {
+            from {
+                opacity: 0;
+                transform: translateX(-60px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0)
+            }
+        }
+
+        @keyframes slideInR {
+            from {
+                opacity: 0;
+                transform: translateX(60px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0)
+            }
+        }
+
+        @keyframes pulse-glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 8px rgba(249, 115, 22, .3)
+            }
+
+            50% {
+                box-shadow: 0 0 25px rgba(249, 115, 22, .6)
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-8px)
+            }
+        }
+
+        @keyframes grain {
+            0% {
+                transform: translate(0)
+            }
+
+            10% {
+                transform: translate(-2%, -2%)
+            }
+
+            20% {
+                transform: translate(2%)
+            }
+
+            30% {
+                transform: translate(-1%, 2%)
+            }
+
+            40% {
+                transform: translate(1%, -1%)
+            }
+
+            50% {
+                transform: translate(-2%, 1%)
+            }
+
+            60% {
+                transform: translate(2%, -2%)
+            }
+
+            70% {
+                transform: translate(-1%)
+            }
+
+            80% {
+                transform: translate(1%, 2%)
+            }
+
+            90% {
+                transform: translate(-2%, -1%)
+            }
+
+            100% {
+                transform: translate(0)
+            }
+        }
+
+        .anim-up {
+            opacity: 0;
+            animation: fadeUp .7s ease forwards
+        }
+
+        .anim-in {
+            opacity: 0;
+            animation: fadeIn .6s ease forwards
+        }
+
+        .anim-sl {
+            opacity: 0;
+            animation: slideInL .7s ease forwards
+        }
+
+        .anim-sr {
+            opacity: 0;
+            animation: slideInR .7s ease forwards
+        }
+
+        .delay-1 {
+            animation-delay: .15s
+        }
+
+        .delay-2 {
+            animation-delay: .3s
+        }
+
+        .delay-3 {
+            animation-delay: .45s
+        }
+
+        .delay-4 {
+            animation-delay: .6s
+        }
+
+        .delay-5 {
+            animation-delay: .75s
+        }
+
+        .cta-pulse {
+            animation: pulse-glow 2.5s ease-in-out infinite
+        }
+
+        .float-anim {
+            animation: float 4s ease-in-out infinite
+        }
+
+        /* Scroll-triggered */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all .65s cubic-bezier(.22, 1, .36, 1)
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0)
+        }
+
+        .reveal-l {
+            opacity: 0;
+            transform: translateX(-40px);
+            transition: all .65s cubic-bezier(.22, 1, .36, 1)
+        }
+
+        .reveal-l.visible {
+            opacity: 1;
+            transform: translateX(0)
+        }
+
+        .reveal-r {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: all .65s cubic-bezier(.22, 1, .36, 1)
+        }
+
+        .reveal-r.visible {
+            opacity: 1;
+            transform: translateX(0)
+        }
+
+        /* Grain overlay */
+        .grain::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+            animation: grain 6s steps(10) infinite;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: .35
+        }
+
+        /* Accordion */
+        .acc-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height .4s ease, padding .3s ease
+        }
+
+        .acc-item.open .acc-body {
+            max-height: 500px;
+            padding-top: .75rem;
+            padding-bottom: 1.25rem
+        }
+
+        .acc-item.open .acc-icon {
+            transform: rotate(45deg)
+        }
+
+        .acc-icon {
+            transition: transform .3s ease
+        }
+
+        /* Gallery + image hover */
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: .75rem
+        }
+
+        .warm-overlay::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at top left, rgba(249, 115, 22, .18), transparent 55%),
+                radial-gradient(circle at bottom right, rgba(249, 115, 22, .14), transparent 55%);
+            mix-blend-mode: soft-light;
+            opacity: .18;
+            pointer-events: none
+        }
+
+        .gallery-item .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(10, 14, 26, .8), transparent);
+            opacity: 0;
+            transition: opacity .35s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 1rem
+        }
+
+        .gallery-item:hover .overlay {
+            opacity: 1
+        }
+
+        .gallery-item img,
+        .gallery-item .placeholder {
+            transition: transform .45s ease
+        }
+
+        .gallery-item:hover img,
+        .gallery-item:hover .placeholder {
+            transform: scale(1.05)
+        }
+
+        /* Nav */
+        .nav-blur {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px)
+        }
+
+        /* Table */
+        .compare-row:hover {
+            background: rgba(249, 115, 22, .06)
+        }
+
+        /* Stat counter */
+        .stat-num {
+            font-variant-numeric: tabular-nums
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0e1a
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #2a3a5c;
+            border-radius: 3px
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f97316
+        }
+
+        /* Mobile menu */
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform .35s ease
+        }
+
+        .mobile-menu.open {
+            transform: translateX(0)
+        }
+    </style>
+</head>
+
+<body class="grain">
+
+    <!-- ====== NAVBAR ====== -->
+    <nav class="fixed top-0 w-full z-50 nav-blur bg-navy-950/80 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+            <a href="#" class="flex items-center gap-2">
+                <div
+                    class="w-8 h-8 rounded-lg bg-action-500 flex items-center justify-center font-mono font-bold text-sm text-navy-950">
+                    75</div>
+                <span class="font-mono font-bold text-sm tracking-wider text-white hidden sm:inline">Claymoss<span
+                        class="text-action-500"> Road</span></span>
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+                <a href="#video" class="hover:text-action-500 transition">Tour</a>
+                <a href="#value" class="hover:text-action-500 transition">Savings</a>
+                <a href="#perks" class="hover:text-action-500 transition">Perks</a>
+                <a href="#gallery" class="hover:text-action-500 transition">Gallery</a>
+                <a href="#faq" class="hover:text-action-500 transition">FAQ</a>
+                <a href="#contact"
+                    class="px-5 py-2 bg-action-500 text-navy-950 font-bold rounded-lg hover:bg-action-600 transition">Apply
+                    Now</a>
+            </div>
+            <button id="menuBtn" class="md:hidden text-white text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu"
+        class="mobile-menu fixed top-0 right-0 w-72 h-full z-50 bg-navy-900/98 border-l border-white/10 flex flex-col pt-20 px-8 gap-6">
+        <button id="menuClose" class="absolute top-5 right-5 text-white text-2xl"><i class="fas fa-times"></i></button>
+        <a href="#video" class="text-lg font-medium text-slate-300 hover:text-action-500 transition menu-link">Tour</a>
+        <a href="#value"
+            class="text-lg font-medium text-slate-300 hover:text-action-500 transition menu-link">Savings</a>
+        <a href="#perks" class="text-lg font-medium text-slate-300 hover:text-action-500 transition menu-link">Perks</a>
+        <a href="#gallery"
+            class="text-lg font-medium text-slate-300 hover:text-action-500 transition menu-link">Gallery</a>
+        <a href="#faq" class="text-lg font-medium text-slate-300 hover:text-action-500 transition menu-link">FAQ</a>
+        <a href="#contact"
+            class="mt-4 text-center py-3 bg-action-500 text-navy-950 font-bold rounded-lg menu-link">Apply Now</a>
+    </div>
+
+    <!-- ====== HERO ====== -->
+    <section class="relative min-h-screen flex items-center pt-16 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800"></div>
+        <div class="absolute top-20 right-10 w-96 h-96 bg-action-500/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-10 left-10 w-72 h-72 bg-blue-500/5 rounded-full blur-3xl"></div>
+        <div
+            class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-20 md:py-28 grid lg:grid-cols-2 gap-12 items-center">
+            <!-- Left -->
+            <div>
+                <div
+                    class="anim-up inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-action-500/30 bg-action-500/10 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-action-500 animate-pulse"></span>
+                    <span class="text-action-500 font-mono text-xs font-bold tracking-wider">NOW LEASING — FAMILIES · PROS · STUDENTS</span>
+                </div>
+                <h1 class="anim-up delay-1 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.08] tracking-tight">
+                    Stop Living in a<br><span class="text-action-500">Sauna Box.</span><br>Start Living in a<br><span
+                        class="bg-gradient-to-r from-action-500 to-yellow-400 bg-clip-text text-transparent"> Luxury Compound.</span>
+                </h1>
+                <p class="anim-up delay-2 mt-6 text-lg text-slate-400 max-w-lg leading-relaxed">
+                    This is where the bond starts. One home. A sun room that makes mornings feel like weekends, a kitchen built for real cooking, a basement that's actually yours, and two free parking spots that cost you exactly nothing. Not a luxury apartment — a place worth coming home to.
+                </p>
+                <!-- Quick Stats -->
+                <div class="anim-up delay-3 mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4">
+                    <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
+                        <div class="text-2xl font-black text-white stat-num">2.5</div>
+                        <div class="text-xs text-slate-500 font-medium mt-1">Bedrooms</div>
+                    </div>
+                    <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
+                        <div class="text-2xl font-black text-action-500 stat-num">2</div>
+                        <div class="text-xs text-slate-500 font-medium mt-1">Free Parking</div>
+                    </div>
+                    <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
+                        <div class="text-2xl font-black text-white stat-num">1</div>
+                        <div class="text-xs text-slate-500 font-medium mt-1">Private Basement</div>
+                    </div>
+                    <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
+                        <div class="text-2xl font-black text-mint-400 stat-num">$967</div>
+                        <div class="text-xs text-slate-500 font-medium mt-1">Saved / Mo / Person</div>
+                    </div>
+                </div>
+                <div class="anim-up delay-4 mt-8 flex flex-col sm:flex-row gap-4">
+                    <a href="#contact"
+                        class="cta-pulse inline-flex items-center justify-center gap-2 px-8 py-4 bg-action-500 text-navy-950 font-bold text-lg rounded-xl hover:bg-action-600 transition-colors">
+                        <i class="fas fa-calendar-check"></i> Apply for a Private Tour
+                    </a>
+                    <a href="#video"
+                        class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/10 text-white font-medium rounded-xl hover:bg-white/5 transition">
+                        <i class="fas fa-play-circle"></i> Watch Walkthrough
+                    </a>
+                </div>
+            </div>
+            <!-- Right: Feature card stack -->
+            <div class="anim-sr delay-2 hidden lg:flex flex-col gap-4">
+                <div class="float-anim p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur">
+                    <div class="flex items-center gap-4 mb-3">
+                        <div class="w-12 h-12 rounded-xl bg-action-500/20 flex items-center justify-center"><i
+                                class="fas fa-sun text-action-500 text-xl"></i></div>
+                        <h3 class="font-bold text-white text-lg">Massive Sun Room</h3>
+                    </div>
+                    <p class="text-slate-400 text-sm">Walls of natural light. Your morning coffee spot, reading nook,
+                        and weekend vibe — all in one room most apartments don't even have.</p>
+                </div>
+                <div class="float-anim p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur"
+                    style="animation-delay:.8s">
+                    <div class="flex items-center gap-4 mb-3">
+                        <div class="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center"><i
+                                class="fas fa-utensils text-blue-400 text-xl"></i></div>
+                        <h3 class="font-bold text-white text-lg">Full-Size Kitchen</h3>
+                    </div>
+                    <p class="text-slate-400 text-sm">Real counter space. Full-size appliances. A kitchen built for
+                        people who actually cook — not a kitchenette crammed between a closet and a wall.</p>
+                </div>
+                <div class="float-anim p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur"
+                    style="animation-delay:1.6s">
+                    <div class="flex items-center gap-4 mb-3">
+                        <div class="w-12 h-12 rounded-xl bg-mint-400/20 flex items-center justify-center"><i
+                                class="fas fa-warehouse text-mint-400 text-xl"></i></div>
+                        <h3 class="font-bold text-white text-lg">Private Basement</h3>
+                    </div>
+                    <p class="text-slate-400 text-sm">Store your gear, set up a home gym, build a workshop. 99% of
+                        Boston apartments charge $200+/mo for a fraction of this space.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 anim-in delay-5">
+            <span class="text-xs text-slate-500 font-mono tracking-wider">SCROLL TO EXPLORE</span>
+            <div class="w-5 h-8 rounded-full border-2 border-slate-600 flex items-start justify-center p-1">
+                <div class="w-1.5 h-2.5 bg-action-500 rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FEATURED SPACE (REPLACES VIDEO) ====== -->
+    <section id="video" class="py-20 md:py-28 bg-navy-900">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12 reveal">
+                <span class="font-mono text-action-500 text-xs font-bold tracking-widest">FEATURED SPACE</span>
+                <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">Bright Living Room & Sun Room</h2>
+                <p class="mt-3 text-slate-400 max-w-xl mx-auto">We don't have a full-house video yet, but this featured
+                    photo gives you a sense of the light and space at 75 Claymoss Road. Scroll down for the full photo
+                    gallery.</p>
+            </div>
+            <div class="reveal delay-1 relative rounded-2xl overflow-hidden border border-white/10 bg-navy-800 warm-overlay">
+                <img src="media/photos/Living Room.JPG" alt="Bright living room and sun room at 75 Claymoss Road"
+                    class="w-full h-full object-cover">
+                <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-navy-950/40 to-transparent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== VALUE CHALLENGE TABLE ====== -->
+    <section id="value" class="py-20 md:py-28 bg-navy-950">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12 reveal">
+                <span class="font-mono text-action-500 text-xs font-bold tracking-widest">THE VALUE CHALLENGE</span>
+                <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">The Math Doesn't Lie</h2>
+                <p class="mt-3 text-slate-400 max-w-2xl mx-auto">When you add parking, storage, and real livable space —
+                    the "luxury" apartment isn't luxury at all. It's just expensive.</p>
+            </div>
+            <div class="reveal delay-1 rounded-2xl border border-white/10 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead>
+                            <tr class="bg-navy-800 border-b border-white/10">
+                                <th class="px-6 py-4 font-mono text-xs tracking-wider text-slate-400">EXPENSE</th>
+                                <th class="px-6 py-4 font-mono text-xs tracking-wider text-action-500 text-center">
+                                    "LUXURY" APT<br><span class="text-slate-600 font-normal">(per person / mo)</span>
+                                </th>
+                                <th class="px-6 py-4 font-mono text-xs tracking-wider text-mint-400 text-center">
+                                    CLAYMOSS<br><span class="text-slate-600 font-normal">(per person / mo)</span></th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-white/5">
+                            <tr class="compare-row transition">
+                                <td class="px-6 py-4 text-white font-medium">Rent (per person, 2–3 people)</td>
+                                <td class="px-6 py-4 text-center text-slate-300">$1,500</td>
+                                <td class="px-6 py-4 text-center text-mint-400 font-bold">$1,000</td>
+                            </tr>
+                            <tr class="compare-row transition">
+                                <td class="px-6 py-4 text-white font-medium">Parking (1 spot)</td>
+                                <td class="px-6 py-4 text-center text-slate-300">$300</td>
+                                <td class="px-6 py-4 text-center text-mint-400 font-bold">$0</td>
+                            </tr>
+                            <tr class="compare-row transition">
+                                <td class="px-6 py-4 text-white font-medium">Storage Unit</td>
+                                <td class="px-6 py-4 text-center text-slate-300">$150</td>
+                                <td class="px-6 py-4 text-center text-mint-400 font-bold">$0</td>
+                            </tr>
+                            <tr class="compare-row transition">
+                                <td class="px-6 py-4 text-white font-medium">Pet Rent / Deposit</td>
+                                <td class="px-6 py-4 text-center text-slate-300">$50</td>
+                                <td class="px-6 py-4 text-center text-mint-400 font-bold">Ask Us</td>
+                            </tr>
+                            <tr class="compare-row transition">
+                                <td class="px-6 py-4 text-white font-medium">Amenity / Building Fees</td>
+                                <td class="px-6 py-4 text-center text-slate-300">$75</td>
+                                <td class="px-6 py-4 text-center text-mint-400 font-bold">$0</td>
+                            </tr>
+                            <tr class="bg-navy-800/50">
+                                <td class="px-6 py-5 text-white font-black text-base">TOTAL / PERSON / MONTH</td>
+                                <td class="px-6 py-5 text-center text-red-400 font-black text-xl">$2,075</td>
+                                <td class="px-6 py-5 text-center text-mint-400 font-black text-xl">$1,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- Savings callout -->
+            <div
+                class="reveal delay-2 mt-8 p-6 rounded-2xl bg-gradient-to-r from-action-500/10 to-mint-400/10 border border-action-500/20 text-center">
+                <p class="text-slate-400 text-sm font-medium">You save per person, per month</p>
+                <p class="text-5xl md:text-6xl font-black text-white mt-2">$<span id="savingsCounter"
+                        class="stat-num">0</span></p>
+                <p class="text-slate-500 text-sm mt-2 font-mono">That's <span class="text-action-500 font-bold">$11,600
+                        / year</span> back in your pocket.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== GALLERY ====== -->
+    <section id="gallery" class="py-20 md:py-28 bg-navy-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12 reveal">
+                <span class="font-mono text-action-500 text-xs font-bold tracking-widest">THE COMPOUND</span>
+                <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">Photo & Video Gallery</h2>
+                <p class="mt-3 text-slate-400">Replace placeholders with your property photos.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                <!-- Wired gallery using your renamed photos -->
+                <div class="gallery-item warm-overlay col-span-2 row-span-2 reveal border border-white/5 rounded-xl">
+                    <img src="media/photos/Living Room.JPG" alt="Living room at 75 Claymoss Road"
+                        class="w-full h-full min-h-[280px] md:min-h-[380px] object-cover">
+                    <div class="overlay"><span class="text-white font-bold text-sm">Living Room</span></div>
+                </div>
+                <div class="gallery-item warm-overlay reveal delay-1 border border-white/5 rounded-xl">
+                    <img src="media/photos/Sun Room.JPG" alt="Sun room at 75 Claymoss Road"
+                        class="w-full h-full min-h-[140px] md:min-h-[180px] object-cover">
+                    <div class="overlay"><span class="text-white font-bold text-sm">Sun Room</span></div>
+                </div>
+                <div class="gallery-item warm-overlay reveal delay-2 border border-white/5 rounded-xl">
+                    <img src="media/photos/Dining Room.JPG" alt="Dining room at 75 Claymoss Road"
+                        class="w-full h-full min-h-[140px] md:min-h-[180px] object-cover">
+                    <div class="overlay"><span class="text-white font-bold text-sm">Dining Room</span></div>
+                </div>
+                <div class="gallery-item warm-overlay reveal delay-2 border border-white/5 rounded-xl">
+                    <img src="media/photos/Kitchen.JPG" alt="Kitchen at 75 Claymoss Road"
+                        class="w-full h-full min-h-[140px] md:min-h-[180px] object-cover">
+                    <div class="overlay"><span class="text-white font-bold text-sm">Kitchen</span></div>
+                </div>
+                <div class="gallery-item warm-overlay reveal delay-3 border border-white/5 rounded-xl">
+                    <video class="w-full h-full min-h-[140px] md:min-h-[180px] object-cover" controls playsinline preload="metadata" autoplay muted loop
+                        poster="media/photos/Living%20Room.JPG">
+                        <source src="media/videos/FIrst%20Room.MP4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="overlay"><span class="text-white font-bold text-sm">First Room</span></div>
+                </div>
+                <div class="gallery-item warm-overlay reveal delay-3 border border-white/5 rounded-xl">
+                    <video class="w-full h-full min-h-[140px] md:min-h-[180px] object-cover" controls playsinline preload="metadata" autoplay muted loop
+                        poster="media/photos/Sun%20Room.JPG">
+                        <source src="media/videos/Second%20Room.MOV" type="video/quicktime">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="overlay"><span class="text-white font-bold text-sm">Second Room</span></div>
+                </div>
+                <div class="gallery-item warm-overlay reveal delay-4 border border-white/5 rounded-xl">
+                    <video class="w-full h-full min-h-[140px] md:min-h-[180px] object-cover" controls playsinline preload="metadata" autoplay muted loop
+                        poster="media/photos/Dining%20Room.JPG">
+                        <source src="media/videos/Third%20Room.MOV" type="video/quicktime">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="overlay"><span class="text-white font-bold text-sm">Third Room</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== BIG THREE PERKS ====== -->
+    <section id="perks" class="py-20 md:py-28 bg-navy-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-14 reveal">
+                <span class="font-mono text-action-500 text-xs font-bold tracking-widest">THE BIG THREE</span>
+                <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">Why This Compound Hits Different</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div
+                    class="reveal delay-1 group p-8 rounded-2xl bg-navy-800/50 border border-white/5 hover:border-action-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-action-500/5">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-action-500/15 flex items-center justify-center mb-5 group-hover:bg-action-500/25 transition">
+                        <i class="fas fa-bed text-action-500 text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">The Master Suite</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">True privacy. Generous square footage. A real
+                        bedroom with room for a king bed, desk, and dresser — not a converted closet marketed as a "flex
+                        room."</p>
+                    <div
+                        class="flex items-center gap-2 text-action-500 text-sm font-bold group-hover:gap-3 transition-all">
+                        <span>Full-size retreat</span><i class="fas fa-arrow-right text-xs"></i></div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="reveal delay-2 group p-8 rounded-2xl bg-navy-800/50 border border-white/5 hover:border-blue-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/5">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-blue-500/15 flex items-center justify-center mb-5 group-hover:bg-blue-500/25 transition">
+                        <i class="fas fa-dumbbell text-blue-400 text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">The Gear Hub</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">A private basement that's yours. Stash your
+                        bikes, build a home gym, store seasonal gear. In Boston, this alone is worth $200+/month — you
+                        get it free.</p>
+                    <div
+                        class="flex items-center gap-2 text-blue-400 text-sm font-bold group-hover:gap-3 transition-all">
+                        <span>Private basement access</span><i class="fas fa-arrow-right text-xs"></i></div>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="reveal delay-3 group p-8 rounded-2xl bg-navy-800/50 border border-white/5 hover:border-mint-400/30 transition-all duration-300 hover:shadow-lg hover:shadow-mint-400/5">
+                    <div
+                        class="w-14 h-14 rounded-xl bg-mint-400/15 flex items-center justify-center mb-5 group-hover:bg-mint-400/25 transition">
+                        <i class="fas fa-car text-mint-400 text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">The Parking Goldmine</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">2 dedicated off-street spots. No permits. No
+                        garage fees. No circling for 20 minutes. In Brighton, that's up to $600/month in value you keep.
+                    </p>
+                    <div
+                        class="flex items-center gap-2 text-mint-400 text-sm font-bold group-hover:gap-3 transition-all">
+                        <span>2 spots included free</span><i class="fas fa-arrow-right text-xs"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FAQ / OBJECTION CRUSHER ====== -->
+    <section id="faq" class="py-20 md:py-28 bg-navy-900">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12 reveal">
+                <span class="font-mono text-action-500 text-xs font-bold tracking-widest">OBJECTION CRUSHER</span>
+                <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">Tough Questions. Real Answers.</h2>
+            </div>
+            <div class="space-y-3 reveal delay-1">
+                <!-- Q1 -->
+                <div class="acc-item rounded-xl border border-white/10 bg-navy-800/50 overflow-hidden">
+                    <button class="acc-toggle w-full flex items-center justify-between px-6 py-5 text-left"
+                        onclick="toggleAcc(this)">
+                        <span class="font-bold text-white text-sm sm:text-base pr-4">"Can 2–3 people share
+                            1 bathroom?"</span>
+                        <span class="acc-icon text-action-500 text-lg flex-shrink-0"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="acc-body px-6">
+                        <p class="text-slate-400 text-sm leading-relaxed"><strong class="text-white">The 1-Bath Sync
+                                System.</strong> Here's the reality: you live in a <em>house</em>, not a 500 sqft
+                            apartment. With a massive living room, sun room, kitchen, and basement, the bathroom isn't a
+                            bottleneck — it's a pit stop. Households with staggered schedules — whether families, working
+                            professionals, or students — find this a non-issue because the rest of the home gives everyone
+                            breathing room that most apartments can't match.</p>
+                    </div>
+                </div>
+                <!-- Q2 -->
+                <div class="acc-item rounded-xl border border-white/10 bg-navy-800/50 overflow-hidden">
+                    <button class="acc-toggle w-full flex items-center justify-between px-6 py-5 text-left"
+                        onclick="toggleAcc(this)">
+                        <span class="font-bold text-white text-sm sm:text-base pr-4">"That 3rd bedroom looks
+                            small..."</span>
+                        <span class="acc-icon text-action-500 text-lg flex-shrink-0"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="acc-body px-6">
+                        <p class="text-slate-400 text-sm leading-relaxed"><strong class="text-white">We call it The Zen
+                                Den.</strong> It's an optimized sleep suite. Think about it: you have a huge living room
+                            to hang out in, a sun room to relax in, a kitchen to cook in, and a basement to store
+                            everything. Your bedroom's only job? High-quality rest. The Zen Den is perfectly sized for a
+                            bed, nightstand, and peace of mind. It's minimalism by design, not compromise.</p>
+                    </div>
+                </div>
+                <!-- Q3 -->
+                <div class="acc-item rounded-xl border border-white/10 bg-navy-800/50 overflow-hidden">
+                    <button class="acc-toggle w-full flex items-center justify-between px-6 py-5 text-left"
+                        onclick="toggleAcc(this)">
+                        <span class="font-bold text-white text-sm sm:text-base pr-4">"What about pets?"</span>
+                        <span class="acc-icon text-action-500 text-lg flex-shrink-0"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="acc-body px-6">
+                        <p class="text-slate-400 text-sm leading-relaxed">We know pets are family. Pet policies are
+                            handled on a case-by-case basis — reach out to our listing contact (below) to discuss your situation directly. No
+                            blanket rejections, no $500 "pet deposits" designed to say no.</p>
+                    </div>
+                </div>
+                <!-- Q4 -->
+                <div class="acc-item rounded-xl border border-white/10 bg-navy-800/50 overflow-hidden">
+                    <button class="acc-toggle w-full flex items-center justify-between px-6 py-5 text-left"
+                        onclick="toggleAcc(this)">
+                        <span class="font-bold text-white text-sm sm:text-base pr-4">"Is Brighton a good
+                            location?"</span>
+                        <span class="acc-icon text-action-500 text-lg flex-shrink-0"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="acc-body px-6">
+                        <p class="text-slate-400 text-sm leading-relaxed">Brighton is one of Boston's best-kept secrets
+                            for families, working professionals, and students. You get neighborhood charm, restaurant
+                            rows, green space, and easy access to the B-line and bus routes — without paying Seaport or
+                            Back Bay prices. Plus, with 2 free parking spots, you're never stranded.</p>
+                    </div>
+                </div>
+                <!-- Q5 -->
+                <div class="acc-item rounded-xl border border-white/10 bg-navy-800/50 overflow-hidden">
+                    <button class="acc-toggle w-full flex items-center justify-between px-6 py-5 text-left"
+                        onclick="toggleAcc(this)">
+                        <span class="font-bold text-white text-sm sm:text-base pr-4">"What's the lease term?"</span>
+                        <span class="acc-icon text-action-500 text-lg flex-shrink-0"><i class="fas fa-plus"></i></span>
+                    </button>
+                    <div class="acc-body px-6">
+                        <p class="text-slate-400 text-sm leading-relaxed">Standard 12-month lease available. Flexible
+                            start dates may be discussed. Contact the listing below for specific availability and move-in
+                            details.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CTA BANNER ====== -->
+    <section class="py-16 bg-gradient-to-r from-action-700 via-action-600 to-action-500 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0"
+                style="background-image:url('data:image/svg+xml,%3Csvg width=60 height=60 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cpath d=%22M0 0h60v60H0z%22 fill=%22none%22/%3E%3Cpath d=%22M30 0v60M0 30h60%22 stroke=%22%23000%22 stroke-width=%221%22/%3E%3C/svg%3E')">
+            </div>
+        </div>
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 text-center reveal">
+            <h2 class="text-3xl md:text-4xl font-black text-navy-950 mb-4">Homes Like This Don't Stay Empty Long.</h2>
+            <p class="text-navy-950/70 text-lg mb-8 max-w-xl mx-auto">This is not a mass-market listing. It's a rare
+                find for families, working professionals, and students who understand value. If that's you — act now.</p>
+            <a href="#contact"
+                class="inline-flex items-center gap-2 px-10 py-4 bg-navy-950 text-white font-bold text-lg rounded-xl hover:bg-navy-800 transition-colors shadow-2xl">
+                <i class="fas fa-calendar-check"></i> Apply for a Private Tour
+            </a>
+        </div>
+    </section>
+
+    <!-- ====== CONTACT ====== -->
+    <section id="contact" class="py-20 md:py-28 bg-navy-950">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12 reveal">
+                <span class="font-mono text-action-500 text-xs font-bold tracking-widest">LET'S TALK</span>
+                <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">Contact Us</h2>
+                <p class="mt-3 text-slate-400">Reach out to schedule your private tour.</p>
+            </div>
+            <div class="reveal delay-1 rounded-2xl border border-white/10 bg-navy-800/50 p-8 md:p-10">
+                <!-- Add your contact name in the h3 below, and email/phone in the two links -->
+                <div class="flex flex-col sm:flex-row items-center gap-6 mb-8 pb-8 border-b border-white/10">
+                    <div class="w-20 h-20 rounded-full bg-action-500/20 flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-user-tie text-action-500 text-3xl"></i>
+                    </div>
+                    <div class="text-center sm:text-left">
+                        <h3 class="text-xl font-bold text-white"> </h3>
+                        <p class="text-action-500 font-medium text-sm">Babuaravind G</p>
+                        <p class="text-slate-400 text-sm mt-1">75 Claymoss Road, Brighton, MA 02135</p>
+                    </div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <a href="mailto:"
+                        class="flex items-center gap-3 p-4 rounded-xl bg-navy-900/50 border border-white/5 hover:border-action-500/30 transition group">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-action-500/15 flex items-center justify-center group-hover:bg-action-500/25 transition">
+                            <i class="fas fa-envelope text-action-500"></i></div>
+                        <div>
+                            <p class="text-xs text-slate-500">Email</p>
+                            <p class="text-white text-sm font-medium">babuaravindg@gmail.com</p>
+                        </div>
+                    </a>
+                    <!-- <a href="tel:"
+                        class="flex items-center gap-3 p-4 rounded-xl bg-navy-900/50 border border-white/5 hover:border-action-500/30 transition group">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-action-500/15 flex items-center justify-center group-hover:bg-action-500/25 transition">
+                            <i class="fas fa-phone text-action-500"></i></div>
+                        <div>
+                            <p class="text-xs text-slate-500">Phone</p>
+                            <p class="text-white text-sm font-medium"></p>
+                        </div>
+                    </a> -->
+                </div>
+                <!-- Contact form — low friction -->
+                <div class="mt-8 space-y-4">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Your Name"
+                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
+                        <input type="email" placeholder="Your Email"
+                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
+                    </div>
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <input type="number" min="1" max="10" placeholder="How many people?"
+                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
+                        <input type="date" placeholder="Move-in date"
+                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
+                        <input type="number" min="0" max="5" placeholder="Pets (number)"
+                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
+                    </div>
+                    <input type="tel" placeholder="Phone (optional)"
+                        class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
+                    <button
+                        class="w-full py-4 bg-action-500 text-navy-950 font-bold text-lg rounded-xl hover:bg-action-600 transition-colors cta-pulse">
+                        <i class="fas fa-paper-plane mr-2"></i> Request a Private Tour
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="py-10 bg-navy-900 border-t border-white/5">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+            <div class="flex items-center gap-2">
+                <div
+                    class="w-6 h-6 rounded bg-action-500 flex items-center justify-center font-mono font-bold text-[10px] text-navy-950">
+                75</div>
+                <span class="font-mono text-xs">Claymoss Road</span>
+            </div>
+            <p>75 Claymoss Road, Brighton, MA 02135</p>
+            <p class="text-slate-600">&copy; 2026 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ====== SCRIPTS ====== -->
+    <script>
+        // Mobile menu
+        const menuBtn = document.getElementById('menuBtn'), mobileMenu = document.getElementById('mobileMenu'), menuClose = document.getElementById('menuClose');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+        menuClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        document.querySelectorAll('.menu-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+        // Accordion
+        function toggleAcc(btn) { const item = btn.parentElement; item.classList.toggle('open'); document.querySelectorAll('.acc-item').forEach(i => { if (i !== item) i.classList.remove('open') }) }
+
+        // Scroll reveal
+        const reveals = document.querySelectorAll('.reveal,.reveal-l,.reveal-r');
+        const io = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target) } }) }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+        reveals.forEach(el => io.observe(el));
+
+        // Counter animation
+        function animateCounter(el, target, duration = 1800) { let start = 0; const step = target / ((duration / 1000) * 60); const tick = () => { start += step; if (start >= target) { el.textContent = target.toLocaleString(); return } el.textContent = Math.floor(start).toLocaleString(); requestAnimationFrame(tick) }; tick() }
+        const counterEl = document.getElementById('savingsCounter');
+        const cio = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { animateCounter(counterEl, 967); cio.unobserve(e.target) } }) }, { threshold: 0.5 });
+        cio.observe(counterEl);
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => { const nav = document.querySelector('nav'); nav.style.borderBottomColor = window.scrollY > 50 ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.03)' });
+    </script>
+</body>
+
+</html>
