@@ -422,8 +422,14 @@
                         class="bg-gradient-to-r from-action-500 to-yellow-400 bg-clip-text text-transparent"> Luxury Compound.</span>
                 </h1>
                 <p class="anim-up delay-2 mt-6 text-lg text-slate-400 max-w-lg leading-relaxed">
-                    This is where the bond starts. One home. A sun room that makes mornings feel like weekends, a kitchen built for real cooking, a basement that's actually yours, and two free parking spots that cost you exactly nothing. Not a luxury apartment — a place worth coming home to.
+                    75 Claymoss Road.This is where the bond starts. One home. A sun room that makes mornings feel like weekends, a kitchen built for real cooking, a basement that's actually yours, and two free parking spots that cost you exactly nothing. Not a luxury apartment — a place worth coming home to.
                 </p>
+                <div
+                    class="anim-up delay-2 mt-5 inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-mint-400/30 bg-mint-400/10">
+                    <i class="fas fa-tag text-mint-400"></i>
+                    <span class="text-sm text-slate-300">Monthly Rent:</span>
+                    <span class="font-mono font-bold text-mint-400">$3,400</span>
+                </div>
                 <!-- Quick Stats -->
                 <div class="anim-up delay-3 mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4">
                     <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
@@ -440,7 +446,7 @@
                     </div>
                     <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
                         <div class="text-2xl font-black text-mint-400 stat-num">$967</div>
-                        <div class="text-xs text-slate-500 font-medium mt-1">Saved / Mo / Person</div>
+                        <div class="text-xs text-slate-500 font-medium mt-1">approx. monthly savings</div>
                     </div>
                 </div>
                 <div class="anim-up delay-4 mt-8 flex flex-col sm:flex-row gap-4">
@@ -496,19 +502,20 @@
         </div>
     </section>
 
-    <!-- ====== FEATURED SPACE (REPLACES VIDEO) ====== -->
+    <!-- ====== FULL WALKTHROUGH VIDEO ====== -->
     <section id="video" class="py-20 md:py-28 bg-navy-900">
         <div class="max-w-5xl mx-auto px-4 sm:px-6">
             <div class="text-center mb-12 reveal">
-                <span class="font-mono text-action-500 text-xs font-bold tracking-widest">FEATURED SPACE</span>
-                <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">Bright Living Room & Sun Room</h2>
-                <p class="mt-3 text-slate-400 max-w-xl mx-auto">We don't have a full-house video yet, but this featured
-                    photo gives you a sense of the light and space at 75 Claymoss Road. Scroll down for the full photo
-                    gallery.</p>
+                <span class="font-mono text-action-500 text-xs font-bold tracking-widest">VIRTUAL TOUR</span>
+                <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">Full House Walkthrough</h2>
+                <p class="mt-3 text-slate-400 max-w-xl mx-auto">See every room at 75 Claymoss Road. Playing at 1.5x speed.</p>
             </div>
-            <div class="reveal delay-1 relative rounded-2xl overflow-hidden border border-white/10 bg-navy-800 warm-overlay">
-                <img src="media/photos/Living Room.JPG" alt="Bright living room and sun room at 75 Claymoss Road"
-                    class="w-full h-full object-cover">
+            <div class="reveal delay-1 relative max-w-md mx-auto rounded-2xl overflow-hidden border border-white/10 bg-black aspect-[9/16]">
+                <video id="walkthroughVideo" class="w-full h-full object-contain bg-black" controls playsinline preload="metadata"
+                    poster="media/photos/Living%20Room.JPG"
+                    src="/media/videos/verticalwalkthrough.MP4">
+                    Your browser does not support the video tag.
+                </video>
                 <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-navy-950/40 to-transparent"></div>
             </div>
         </div>
@@ -530,15 +537,15 @@
                             <tr class="bg-navy-800 border-b border-white/10">
                                 <th class="px-6 py-4 font-mono text-xs tracking-wider text-slate-400">EXPENSE</th>
                                 <th class="px-6 py-4 font-mono text-xs tracking-wider text-action-500 text-center">
-                                    "LUXURY" APT<br><span class="text-slate-600 font-normal">(per person / mo)</span>
+                                    "LUXURY" APT<br><span class="text-slate-600 font-normal">(per month)</span>
                                 </th>
                                 <th class="px-6 py-4 font-mono text-xs tracking-wider text-mint-400 text-center">
-                                    CLAYMOSS<br><span class="text-slate-600 font-normal">(per person / mo)</span></th>
+                                    CLAYMOSS<br><span class="text-slate-600 font-normal">(per month)</span></th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-white/5">
                             <tr class="compare-row transition">
-                                <td class="px-6 py-4 text-white font-medium">Rent (per person, 2–3 people)</td>
+                                <td class="px-6 py-4 text-white font-medium">Rent (per month)</td>
                                 <td class="px-6 py-4 text-center text-slate-300">$1,500</td>
                                 <td class="px-6 py-4 text-center text-mint-400 font-bold">$1,000</td>
                             </tr>
@@ -574,7 +581,7 @@
             <!-- Savings callout -->
             <div
                 class="reveal delay-2 mt-8 p-6 rounded-2xl bg-gradient-to-r from-action-500/10 to-mint-400/10 border border-action-500/20 text-center">
-                <p class="text-slate-400 text-sm font-medium">You save per person, per month</p>
+                <p class="text-slate-400 text-sm font-medium">Estimated yearly savings</p>
                 <p class="text-5xl md:text-6xl font-black text-white mt-2">$<span id="savingsCounter"
                         class="stat-num">0</span></p>
                 <p class="text-slate-500 text-sm mt-2 font-mono">That's <span class="text-action-500 font-bold">$11,600
@@ -589,7 +596,6 @@
             <div class="text-center mb-12 reveal">
                 <span class="font-mono text-action-500 text-xs font-bold tracking-widest">THE COMPOUND</span>
                 <h2 class="mt-3 text-3xl md:text-4xl font-black text-white">Photo & Video Gallery</h2>
-                <p class="mt-3 text-slate-400">Replace placeholders with your property photos.</p>
             </div>
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
                 <!-- Wired gallery using your renamed photos -->
@@ -820,14 +826,14 @@
                     </div>
                 </div>
                 <div class="grid sm:grid-cols-2 gap-4">
-                    <a href="mailto:"
+                    <a href="mailto:tour.claymossbond@outlook.com"
                         class="flex items-center gap-3 p-4 rounded-xl bg-navy-900/50 border border-white/5 hover:border-action-500/30 transition group">
                         <div
                             class="w-10 h-10 rounded-lg bg-action-500/15 flex items-center justify-center group-hover:bg-action-500/25 transition">
                             <i class="fas fa-envelope text-action-500"></i></div>
                         <div>
                             <p class="text-xs text-slate-500">Email</p>
-                            <p class="text-white text-sm font-medium">babuaravindg@gmail.com</p>
+                            <p class="text-white text-sm font-medium">tour.claymossbond@outlook.com</p>
                         </div>
                     </a>
                     <!-- <a href="tel:"
@@ -842,28 +848,51 @@
                     </a> -->
                 </div>
                 <!-- Contact form — low friction -->
-                <div class="mt-8 space-y-4">
+                <form id="tourRequestForm" class="mt-8 rounded-2xl border border-white/10 bg-navy-900/70 p-5 md:p-6 space-y-5">
+                    <div class="flex items-center justify-between gap-4 pb-3 border-b border-white/10">
+                        <p class="text-white font-semibold">Tell us about your move</p>
+                        <p class="text-xs text-slate-400 font-mono">Takes 30 seconds</p>
+                    </div>
                     <div class="grid sm:grid-cols-2 gap-4">
-                        <input type="text" placeholder="Your Name"
-                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
-                        <input type="email" placeholder="Your Email"
-                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
+                        <div>
+                            <label for="requestName" class="block text-xs text-slate-400 mb-1.5">Full name</label>
+                            <input id="requestName" type="text" placeholder="Your Name" required
+                                class="w-full px-4 py-3 bg-navy-950/80 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-action-500/30 focus:border-action-500/50 transition">
+                        </div>
+                        <div>
+                            <label for="requestEmail" class="block text-xs text-slate-400 mb-1.5">Email</label>
+                            <input id="requestEmail" type="email" placeholder="your@email.com" required
+                                class="w-full px-4 py-3 bg-navy-950/80 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-action-500/30 focus:border-action-500/50 transition">
+                        </div>
                     </div>
                     <div class="grid sm:grid-cols-3 gap-4">
-                        <input type="number" min="1" max="10" placeholder="How many people?"
-                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
-                        <input type="date" placeholder="Move-in date"
-                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
-                        <input type="number" min="0" max="5" placeholder="Pets (number)"
-                            class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
+                        <div>
+                            <label for="requestPeople" class="block text-xs text-slate-400 mb-1.5">People moving in</label>
+                            <input id="requestPeople" type="number" min="1" max="10" placeholder="2"
+                                class="w-full px-4 py-3 bg-navy-950/80 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-action-500/30 focus:border-action-500/50 transition">
+                        </div>
+                        <div>
+                            <label for="moveInDate" class="block text-xs text-slate-400 mb-1.5">Expected move-in date</label>
+                            <input id="moveInDate" type="date"
+                                class="w-full px-4 py-3 bg-navy-950/80 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-action-500/30 focus:border-action-500/50 transition">
+                        </div>
+                        <div>
+                            <label for="requestPets" class="block text-xs text-slate-400 mb-1.5">Pets</label>
+                            <input id="requestPets" type="number" min="0" max="5" placeholder="0"
+                                class="w-full px-4 py-3 bg-navy-950/80 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-action-500/30 focus:border-action-500/50 transition">
+                        </div>
                     </div>
-                    <input type="tel" placeholder="Phone (optional)"
-                        class="w-full px-4 py-3 bg-navy-900 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:border-action-500/50 transition">
-                    <button
-                        class="w-full py-4 bg-action-500 text-navy-950 font-bold text-lg rounded-xl hover:bg-action-600 transition-colors cta-pulse">
+                    <div>
+                        <label for="requestPhone" class="block text-xs text-slate-400 mb-1.5">Phone (optional)</label>
+                        <input id="requestPhone" type="tel" placeholder="+1 (###) ###-####"
+                            class="w-full px-4 py-3 bg-navy-950/80 border border-white/10 rounded-xl text-white text-sm placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-action-500/30 focus:border-action-500/50 transition">
+                    </div>
+                    <button type="submit"
+                        class="w-full py-4 bg-gradient-to-r from-action-500 to-action-600 text-navy-950 font-black text-lg rounded-xl hover:from-action-600 hover:to-action-700 transition-all cta-pulse shadow-lg shadow-action-700/30">
                         <i class="fas fa-paper-plane mr-2"></i> Request a Private Tour
                     </button>
-                </div>
+                    <p class="text-xs text-slate-500 text-center">Opens your email app with details pre-filled.</p>
+                </form>
             </div>
         </div>
     </section>
@@ -902,12 +931,60 @@
         // Counter animation
         function animateCounter(el, target, duration = 1800) { let start = 0; const step = target / ((duration / 1000) * 60); const tick = () => { start += step; if (start >= target) { el.textContent = target.toLocaleString(); return } el.textContent = Math.floor(start).toLocaleString(); requestAnimationFrame(tick) }; tick() }
         const counterEl = document.getElementById('savingsCounter');
-        const cio = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { animateCounter(counterEl, 967); cio.unobserve(e.target) } }) }, { threshold: 0.5 });
+        const cio = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    animateCounter(counterEl, 11600);
+                    cio.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.5 });
         cio.observe(counterEl);
 
         // Navbar background on scroll
         window.addEventListener('scroll', () => { const nav = document.querySelector('nav'); nav.style.borderBottomColor = window.scrollY > 50 ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.03)' });
+
+        // Full House Walkthrough: vertical walkthrough only, 1.5x speed
+        const walkthrough = document.getElementById('walkthroughVideo');
+        if (walkthrough) {
+            walkthrough.src = '/media/videos/verticalwalkthrough.MP4';
+            walkthrough.playbackRate = 1.5;
+            walkthrough.addEventListener('loadedmetadata', () => { walkthrough.playbackRate = 1.5; });
+        }
+
+        // Contact CTA: open pre-filled email draft
+        const tourRequestForm = document.getElementById('tourRequestForm');
+        if (tourRequestForm) {
+            tourRequestForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('requestName')?.value?.trim() || '';
+                const email = document.getElementById('requestEmail')?.value?.trim() || '';
+                const people = document.getElementById('requestPeople')?.value?.trim() || '';
+                const moveInDate = document.getElementById('moveInDate')?.value || '';
+                const pets = document.getElementById('requestPets')?.value?.trim() || '';
+                const phone = document.getElementById('requestPhone')?.value?.trim() || '';
+
+                const subject = encodeURIComponent(`Private Tour Request - ${name || 'New Lead'}`);
+                const body = encodeURIComponent(
+`Private Tour Request
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone || 'N/A'}
+How many people: ${people || 'N/A'}
+Expected move-in date: ${moveInDate || 'N/A'}
+Pets (number): ${pets || 'N/A'}
+`
+                );
+
+                window.location.href = `mailto:tour.claymossbond@outlook.com?subject=${subject}&body=${body}`;
+            });
+        }
     </script>
+    <!-- Vercel Web Analytics (enable in project dashboard) -->
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+    <script defer src="/_vercel/insights/script.js"></script>
 </body>
 
 </html>
